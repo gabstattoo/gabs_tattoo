@@ -6,6 +6,7 @@
 <title>Gabs Tatto | Tatuagem em Lucas do Rio Verde – MT</title>
 <meta name="google-site-verification" content="T-7EltEmuwdsMmATBxZ8e6gHWtC6DLN5ljmUTlOJrqs" />
 <meta name="robots" content="index,follow">
+<meta name="theme-color" content="#0d0a0c">
 <link rel="canonical" href="https://gabstatto.pages.dev/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
@@ -321,6 +322,30 @@ footer{background:#0a0709;border-top:1px solid var(--line);padding:52px 0 34px}
 .expo-card{backface-visibility:visible;will-change:transform,opacity}
 .expo-card img{-webkit-user-drag:none;pointer-events:none}
 </style>
+
+<!-- Layout novo a partir das referências do Pinterest (prévia 2026-12-23): só celular -->
+<style id="layout-pinterest">
+.atalhos-app,.chips-estilo,.grade-app{display:none}
+@media (max-width:760px){
+  .atalhos-app{display:flex;gap:18px;overflow-x:auto;padding:20px 18px 6px;scrollbar-width:none}
+  .atalhos-app::-webkit-scrollbar{display:none}
+  .atalhos-app a{flex:0 0 auto;display:flex;flex-direction:column;align-items:center;gap:7px;color:var(--text);text-decoration:none;font-size:12px;font-weight:600}
+  .atalhos-app .anel{width:62px;height:62px;border-radius:50%;padding:3px;background:conic-gradient(from 210deg,var(--hot),var(--pink),#8a4bff,var(--hot))}
+  .atalhos-app .anel span{width:100%;height:100%;border-radius:50%;display:grid;place-items:center;background:var(--panel2);border:3px solid var(--bg)}
+  .atalhos-app svg{width:26px;height:26px;stroke:var(--pink);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+  .chips-estilo{display:flex;gap:9px;overflow-x:auto;padding:4px 2px 16px;scrollbar-width:none}
+  .chips-estilo::-webkit-scrollbar{display:none}
+  .chips-estilo button{flex:0 0 auto;min-height:48px;padding:10px 18px;border-radius:999px;border:1px solid var(--line);background:var(--panel2);color:var(--text);font:inherit;font-weight:700;font-size:14px;cursor:pointer}
+  .chips-estilo button b{color:var(--pink);font-weight:800}
+  .chips-estilo button:active{background:var(--hot);color:#fff}
+  .chips-estilo button:active b{color:#fff}
+  .grade-app{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:26px}
+  .grade-app a{display:block;border-radius:14px;overflow:hidden;aspect-ratio:3/4;background:var(--panel2)}
+  .grade-app img{width:100%;height:100%;object-fit:cover;display:block}
+  .grade-titulo{display:block;margin-top:30px;font-weight:800;font-size:17px}
+}
+@media (min-width:761px){.grade-titulo{display:none}}
+</style>
 </head>
 <body>
 
@@ -370,12 +395,28 @@ footer{background:#0a0709;border-top:1px solid var(--line);padding:52px 0 34px}
     </div>
   </div>
 
-  <section id="estilos">
+  
+  <nav class="atalhos-app" aria-label="Atalhos rápidos">
+    <a href="#estilos"><span class="anel"><span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5v17M3.5 12h17"/></svg></span></span>Estilos</a>
+    <a href="#galeria"><span class="anel"><span><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="4"/><circle cx="9" cy="9" r="1.8"/><path d="m5 19 5-5 3 3 3-3 3 3"/></svg></span></span>Galeria</a>
+    <a href="#precos"><span class="anel"><span><svg viewBox="0 0 24 24"><path d="M4 4h7l9 9-7 7-9-9z"/><circle cx="8" cy="8" r="1.6"/></svg></span></span>Preços</a>
+    <a href="https://instagram.com/gabs_tatto" target="_blank" rel="noopener"><span class="anel"><span><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor"/></svg></span></span>Instagram</a>
+    <a href="https://wa.me/5565999287346" target="_blank" rel="noopener"><span class="anel"><span><svg viewBox="0 0 24 24"><path d="M12 3.5a8.5 8.5 0 0 0-7.3 12.8L3.5 20.5l4.3-1.1A8.5 8.5 0 1 0 12 3.5z"/></svg></span></span>WhatsApp</a>
+  </nav>
+
+<section id="estilos">
     <div class="wrap">
       <div class="section-head">
         <p class="kicker">Estilos</p>
         <h2>Qual combina <span class="script">com você?</span></h2>
         <p>Do traço fininho ao blackwork marcante. Toque em um estilo e ele já entra no seu pedido de agendamento.</p>
+      </div>
+      
+      <div class="chips-estilo" aria-label="Escolher estilo rápido">
+        <button type="button" data-style="Flash / autoral">Flash <b>a partir de R$ 120</b></button>
+        <button type="button" data-style="Fine line">Fine line</button>
+        <button type="button" data-style="Blackwork">Blackwork</button>
+        <button type="button" data-style="Flash / autoral">Autoral</button>
       </div>
       <div class="styles">
         <article class="style-card">
@@ -589,6 +630,7 @@ footer{background:#0a0709;border-top:1px solid var(--line);padding:52px 0 34px}
       <div><p class="kicker">Contato</p>
         <a href="https://instagram.com/gabs_tatto" target="_blank" rel="noopener">Instagram @gabs_tatto</a>
         <a href="https://wa.me/5565999287346" target="_blank" rel="noopener">WhatsApp (65) 99928-7346</a>
+        <a href="tel:+5565999287346">Ligar (65) 99928-7346</a>
       </div>
       <div><p class="kicker">Horários</p>
         <p>Atendimento com hora marcada.<br>Peça seu horário pelo formulário.</p>
@@ -598,6 +640,7 @@ footer{background:#0a0709;border-top:1px solid var(--line);padding:52px 0 34px}
       </div>
     </div>
     <p class="copy">Gabs Tatto — obrigada pela preferência, agende seu horário.</p>
+    <p class="copy" style="margin-top:8px;opacity:.75">Privacidade: o pedido é montado no seu aparelho e nada é enviado automaticamente. Você copia a mensagem e envia quando quiser — seus dados vão só na mensagem que você mandar.</p>
   </div>
 </footer>
 
@@ -1058,5 +1101,47 @@ footer{background:#0a0709;border-top:1px solid var(--line);padding:52px 0 34px}
   requestAnimationFrame(frame);
 })();
 </script>
+
+<!-- Layout app no celular (prévia 2026-12-23): só abaixo de 760px, desktop igual -->
+<style id="layout-app-celular">
+.app-tabbar{display:none}
+@media (max-width:760px){
+  body{padding-bottom:104px}
+  .dock{display:none}
+  .hero{padding:104px 0 30px}
+  main section{margin:14px 12px;padding:30px 0;background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:28px;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+  main section:not(.expo){overflow:clip}
+  main section .wrap{width:calc(100% - 36px)}
+  footer{margin:14px 12px 0;border:1px solid var(--line);border-radius:28px;overflow:clip}
+  .btn{min-height:54px}
+  .choices button,.choices label{min-height:52px}
+  input,select,textarea{min-height:54px;font-size:16px;border-radius:16px}
+  .field{margin-bottom:22px}
+  .app-tabbar{position:fixed;left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:60;display:grid;grid-template-columns:repeat(5,1fr);align-items:end;padding:10px 6px 8px;border-radius:26px;background:rgba(26,18,24,.78);border:1px solid rgba(239,169,198,.28);backdrop-filter:blur(18px) saturate(1.5);-webkit-backdrop-filter:blur(18px) saturate(1.5);box-shadow:0 16px 38px rgba(0,0,0,.45)}
+  .app-tabbar a{display:flex;flex-direction:column;align-items:center;gap:3px;color:var(--muted);text-decoration:none;font-size:11px;font-weight:600;line-height:1;padding:4px 0}
+  .app-tabbar a svg{width:23px;height:23px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+  .app-tabbar a.ativo{color:var(--pink)}
+  .app-tabbar a.agendar{color:#fff}
+  .app-tabbar a.agendar .bola{width:54px;height:54px;margin-top:-30px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(145deg,var(--pink2),var(--hot));border:3px solid var(--bg);box-shadow:0 10px 24px rgba(214,51,108,.5)}
+  .app-tabbar a.agendar svg{width:26px;height:26px;stroke:#fff}
+}
+</style>
+<nav class="app-tabbar" aria-label="Navegação do aplicativo">
+  <a href="#inicio" data-tab="inicio"><svg viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/></svg>Início</a>
+  <a href="#estilos" data-tab="estilos"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5v17M3.5 12h17"/></svg>Estilos</a>
+  <a href="#agendar" class="agendar" data-tab="agendar"><span class="bola"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></span>Agendar</a>
+  <a href="#precos" data-tab="precos"><svg viewBox="0 0 24 24"><path d="M4 4h7l9 9-7 7-9-9z"/><circle cx="8" cy="8" r="1.6"/></svg>Preços</a>
+  <a href="https://wa.me/5565999287346" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 3.5a8.5 8.5 0 0 0-7.3 12.8L3.5 20.5l4.3-1.1A8.5 8.5 0 1 0 12 3.5z"/></svg>WhatsApp</a>
+</nav>
+<script>
+(function(){var tabs=document.querySelectorAll('.app-tabbar a[data-tab]');if(!('IntersectionObserver' in window)||!tabs.length)return;var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){tabs.forEach(function(t){t.classList.toggle('ativo',t.dataset.tab===e.target.id)});}})},{rootMargin:'-40% 0px -55% 0px'});['inicio','estilos','galeria','precos','agendar'].forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el)});})();
+</script>
+
+
+<script>
+/* Grade de fotos estilo perfil de app (só celular): reaproveita as fotos do carrossel, sem pesar a página */
+(function(){var wrap=document.querySelector('#galeria .wrap');if(!wrap)return;var imgs=document.querySelectorAll('#ring .expo-card img');if(!imgs.length)return;var t=document.createElement('p');t.className='grade-titulo';t.textContent='Trabalhos em grade — toque pra pedir o seu';var g=document.createElement('div');g.className='grade-app';imgs.forEach(function(im){var a=document.createElement('a');a.href='#agendar';a.setAttribute('aria-label','Pedir tatuagem parecida: '+(im.alt||'trabalho da Gabs'));var c=document.createElement('img');c.src=im.src;c.alt=im.alt;c.loading='lazy';c.decoding='async';a.appendChild(c);g.appendChild(a);});wrap.appendChild(t);wrap.appendChild(g);})();
+</script>
+
 </body>
 </html>
