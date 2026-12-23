@@ -346,6 +346,35 @@ footer{background:#0a0709;border-top:1px solid var(--line);padding:52px 0 34px}
 }
 @media (min-width:761px){.grade-titulo{display:none}}
 </style>
+
+<!-- Layout novo no desktop (prévia 2026-12-23): mesma cara do celular, adaptada pra tela grande; celular igual -->
+<style id="layout-desktop-novo">
+@media (min-width:761px){
+  main section{margin:24px auto;max-width:1180px;width:calc(100% - 48px);padding:56px 0;background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:32px;box-shadow:0 22px 48px rgba(0,0,0,.35)}
+  main section:not(.expo){overflow:clip}
+  main section .wrap{width:calc(100% - 72px)}
+  footer{margin:24px auto 0;max-width:1180px;width:calc(100% - 48px);border:1px solid var(--line);border-radius:32px;overflow:clip}
+  .atalhos-app{display:flex;justify-content:center;gap:38px;padding:36px 18px 4px}
+  .atalhos-app a{display:flex;flex-direction:column;align-items:center;gap:9px;color:var(--text);text-decoration:none;font-size:13px;font-weight:600;transition:transform .25s ease}
+  .atalhos-app a:hover{transform:translateY(-4px)}
+  .atalhos-app .anel{width:78px;height:78px;border-radius:50%;padding:3px;background:conic-gradient(from 210deg,var(--hot),var(--pink),#8a4bff,var(--hot))}
+  .atalhos-app .anel span{width:100%;height:100%;border-radius:50%;display:grid;place-items:center;background:var(--panel2);border:3px solid var(--bg)}
+  .atalhos-app svg{width:32px;height:32px;stroke:var(--pink);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+  .chips-estilo{display:flex;flex-wrap:wrap;gap:11px;padding:4px 0 22px}
+  .chips-estilo button{min-height:52px;padding:12px 24px;border-radius:999px;border:1px solid var(--line);background:var(--panel2);color:var(--text);font:inherit;font-weight:700;font-size:15px;cursor:pointer;transition:background .2s ease,transform .2s ease}
+  .chips-estilo button:hover{background:var(--hot);color:#fff;transform:translateY(-2px)}
+  .chips-estilo button b{color:var(--pink);font-weight:800}
+  .chips-estilo button:hover b{color:#fff}
+  .grade-titulo{display:block;margin-top:38px;font-weight:800;font-size:20px;text-align:center}
+  .grade-app{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:20px}
+  .grade-app a{display:block;border-radius:18px;overflow:hidden;aspect-ratio:3/4;background:var(--panel2)}
+  .grade-app img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s ease}
+  .grade-app a:hover img{transform:scale(1.06)}
+}
+@media (prefers-reduced-motion:reduce){
+  .atalhos-app a,.chips-estilo button,.grade-app img{transition:none}
+}
+</style>
 </head>
 <body>
 
